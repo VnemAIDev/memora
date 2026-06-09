@@ -1,0 +1,34 @@
+# Build & cache
+__pycache__/
+*.py[cod]
+*.egg-info/
+*.egg
+.venv/
+venv/
+.mypy_cache/
+.pytest_cache/
+.ruff_cache/
+
+# Runtime artifacts (these live in ~/.claude-memory/, not in the repo)
+graph.db
+graph.db-wal
+graph.db-shm
+server.log
+models/
+
+# Editor / OS
+.DS_Store
+.idea/
+.vscode/
+*.swp
+*~
+
+# Local dev
+.env
+.envrc
+
+# Build artifacts
+dist/
+build/
+*.tar.gz
+*.zip
